@@ -1,0 +1,1 @@
+window.CARD_INDEX={"built":"2026-12-15","sets":[],"cards":[]};
